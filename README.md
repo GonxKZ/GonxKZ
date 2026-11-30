@@ -10,12 +10,12 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 29 nov 2025 al 29 nov 2026. Datos del calendario de contribuciones de GitHub.
+Del 30 nov 2025 al 30 nov 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 38.251 |
-| Commits con desglose disponible | 34.064 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 38.249 |
+| Commits con desglose disponible | 34.062 |
 | Pull requests con desglose disponible | 1859 |
 | Issues con desglose disponible | 2095 |
 | Revisiones de PR con desglose disponible | 228 |
@@ -86,4 +86,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 29/11/2026, 17:13:44 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 30/11/2026, 21:12:41 (Europe/Madrid). Actualización programada cada día.</sub>
