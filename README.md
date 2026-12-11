@@ -10,14 +10,14 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 09 dic 2025 al 09 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 11 dic 2025 al 11 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 38.463 |
-| Commits con desglose disponible | 34.318 |
-| Pull requests con desglose disponible | 1860 |
-| Issues con desglose disponible | 2052 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 39.486 |
+| Commits con desglose disponible | 35.343 |
+| Pull requests con desglose disponible | 1872 |
+| Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
 
@@ -29,7 +29,7 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
-| [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 09 dic 2026 |
+| [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 10 dic 2026 |
 | [GonxKZ/atllashabita](https://github.com/GonxKZ/atllashabita) | TypeScript | 20 jul 2026 |
 | [GonxKZ/MACARENA-IAJ](https://github.com/GonxKZ/MACARENA-IAJ) | Python | 12 mar 2026 |
 | [GonxKZ/ecc-learning-engine](https://github.com/GonxKZ/ecc-learning-engine) | C++ | 13 sept 2025 |
@@ -37,19 +37,19 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 ### PRs públicas recientes
 
-- [#885 chore(release): publish MARS-TITAN V15 Waves 1-4 and PC1 shared GPU queue](https://github.com/GonxKZ/mars-titan/pull/885) · GonxKZ/mars-titan · Cerrada · 09 dic 2026
-- [#827 Separar la validación financiera por componentes](https://github.com/GonxKZ/mars-titan/pull/827) · GonxKZ/mars-titan · Cerrada · 09 dic 2026
-- [#866 Verificar los kernels de Titans de PC2 junto a las entradas de PC1](https://github.com/GonxKZ/mars-titan/pull/866) · GonxKZ/mars-titan · Cerrada · 09 dic 2026
-- [#819 Aislar las pruebas de coste del determinismo](https://github.com/GonxKZ/mars-titan/pull/819) · GonxKZ/mars-titan · Cerrada · 09 dic 2026
-- [#741 Acotar los episodios RL por su cinta y exigir grupos completos](https://github.com/GonxKZ/mars-titan/pull/741) · GonxKZ/mars-titan · Cerrada · 09 dic 2026
+- [#897 feat(v15): ET-BLoM V2 (self-encoding half L//2, --v15-etblom-passes {2,3}, 4th+5th hostile audits CLEAN&#95;PASS, 100% cov)](https://github.com/GonxKZ/mars-titan/pull/897) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
+- [#896 feat(v15): dynamic ET-BLoM intermediate block depth for any autosized backbone&#95;layers](https://github.com/GonxKZ/mars-titan/pull/896) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
+- [#895 feat(v15): ET-BLoM (1+2 intermediate passes), 3rd hostile audit (10/10 + M07), mutation/differential suite &amp; LEEME](https://github.com/GonxKZ/mars-titan/pull/895) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
+- [#894 feat(v15): Frontier Pillars 1, 2 (toggleable SFT+RL), 3 (Blackwell fastpath), and 5 (DS1/DS2 auto-HPO)](https://github.com/GonxKZ/mars-titan/pull/894) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
+- [#893 fix(v15): 62.9x Triton Schulz inverse, -87% host syncs, split grad clip, and 10 hostile audit fixes](https://github.com/GonxKZ/mars-titan/pull/893) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
 
 ### Commits públicos recientes
 
-- [chore(release): publish MARS-TITAN V15 Waves 1-4 and PC1 shared GPU queue](https://github.com/GonxKZ/mars-titan/commit/55e49c28f723895713957c294916b93cf406a180) · GonxKZ/mars-titan · 09 dic 2026
-- [merge(v15): reconcile github/main PC1 shared GPU queue and trace receipts into v15-tier-a-foundation](https://github.com/GonxKZ/mars-titan/commit/f80957961f88a10df4703bc846115bff5534ab80) · GonxKZ/mars-titan · 09 dic 2026
-- [docs(v15): publish Wave-4 Mermaid dossier, research memories, and fluid physics site](https://github.com/GonxKZ/mars-titan/commit/6cc4cc924ec25f22ef1963c54f13f10f91f0024a) · GonxKZ/mars-titan · 09 dic 2026
-- [fix(v15): close Wave-4 implicit-invariant counterexamples and add Hypothesis property suites](https://github.com/GonxKZ/mars-titan/commit/1b057bb94b4bd748d3e043cabd2c42d26cca1029) · GonxKZ/mars-titan · 09 dic 2026
-- [feat(v15): add Wave-4 Triton FP32 kernels, geometry traces, BEMA/WSD, and 4B Blackwell autosizer](https://github.com/GonxKZ/mars-titan/commit/c413055419fc8a70233ae5f91325f8aae34acace) · GonxKZ/mars-titan · 09 dic 2026
+- [Merge pull request #897 from GonxKZ/v15-tier-a-foundations](https://github.com/GonxKZ/mars-titan/commit/2b3e3102e0257d17bcd31416b224dcef536696b0) · GonxKZ/mars-titan · 10 dic 2026
+- [feat(v15): ET-BLoM V2 (self-encoding L//2, 2/3 passes, QKV+expert sharing, 100% cov, 5th audit CLEAN](https://github.com/GonxKZ/mars-titan/commit/2621456091367968a75499b08dd6cc33211b56aa) · GonxKZ/mars-titan · 10 dic 2026
+- [Merge pull request #896 from GonxKZ/v15-tier-a-foundations](https://github.com/GonxKZ/mars-titan/commit/f8ccfa3a177185e983972d76b3224ea00ca93091) · GonxKZ/mars-titan · 10 dic 2026
+- [feat(v15): auto-scale ET-BLoM intermediate block depth for any autosized backbone&#95;layers](https://github.com/GonxKZ/mars-titan/commit/13a401e0a8a655a19536745fe67d7321601b6587) · GonxKZ/mars-titan · 10 dic 2026
+- [Merge pull request #895 from GonxKZ/v15-tier-a-foundations](https://github.com/GonxKZ/mars-titan/commit/d9dfd2d178ab84ec039ad1862ec8180beca5e4df) · GonxKZ/mars-titan · 10 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
@@ -57,20 +57,20 @@ Bytes de código en 65 de 65 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 34.1% | 154.041.919 |
-| Rust | 29.9% | 135.192.331 |
-| Python | 15.5% | 69.960.930 |
-| JavaScript | 7.2% | 32.595.627 |
-| Java | 4.9% | 22.233.153 |
-| C++ | 4.4% | 19.778.920 |
-| Shell | 0.8% | 3.427.038 |
-| PLpgSQL | 0.7% | 3.225.737 |
-| CSS | 0.6% | 2.607.568 |
-| PowerShell | 0.5% | 2.366.726 |
-| HTML | 0.5% | 2.079.793 |
-| Fluent | 0.3% | 1.183.132 |
-| C | 0.2% | 781.673 |
-| Jupyter Notebook | 0.1% | 444.957 |
+| TypeScript | 38.8% | 212.854.942 |
+| Rust | 33.0% | 181.061.354 |
+| Python | 12.8% | 70.505.904 |
+| JavaScript | 4.3% | 23.646.925 |
+| Java | 4.1% | 22.233.153 |
+| C++ | 3.6% | 19.778.920 |
+| Shell | 0.7% | 3.600.157 |
+| PLpgSQL | 0.6% | 3.500.386 |
+| CSS | 0.5% | 2.788.664 |
+| PowerShell | 0.4% | 2.412.343 |
+| HTML | 0.4% | 2.080.144 |
+| Fluent | 0.2% | 1.183.132 |
+| C | 0.1% | 781.673 |
+| Jupyter Notebook | 0.1% | 452.021 |
 | TeX | 0.1% | 424.593 |
 | Makefile | 0.1% | 391.187 |
 | C# | 0.1% | 357.062 |
@@ -86,4 +86,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 9/12/2026, 23:24:24 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 11/12/2026, 1:06:16 (Europe/Madrid). Actualización programada cada día.</sub>
