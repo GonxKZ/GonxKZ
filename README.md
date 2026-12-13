@@ -86,4 +86,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 13/12/2026, 0:03:51 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 13/12/2026, 23:49:49 (Europe/Madrid). Actualización programada cada día.</sub>
