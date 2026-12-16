@@ -14,9 +14,9 @@ Del 16 dic 2025 al 16 dic 2026. Datos del calendario de contribuciones de GitHub
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 39.506 |
-| Commits con desglose disponible | 35.357 |
-| Pull requests con desglose disponible | 1877 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 39.993 |
+| Commits con desglose disponible | 35.800 |
+| Pull requests con desglose disponible | 1921 |
 | Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
@@ -29,27 +29,27 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
+| [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 16 dic 2026 |
 | [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 16 dic 2026 |
-| [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 10 dic 2026 |
 | [GonxKZ/atllashabita](https://github.com/GonxKZ/atllashabita) | TypeScript | 20 jul 2026 |
 | [GonxKZ/MACARENA-IAJ](https://github.com/GonxKZ/MACARENA-IAJ) | Python | 12 mar 2026 |
 | [GonxKZ/ecc-learning-engine](https://github.com/GonxKZ/ecc-learning-engine) | C++ | 13 sept 2025 |
 
 ### PRs públicas recientes
 
-- [#5 feat(ambito-y-vida): añade el capítulo sobre ámbito, enlace, duración y vida útil](https://github.com/GonxKZ/interactive-learningBook/pull/5) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
-- [#3 build: prepara la aplicación web y sus contratos de interfaz](https://github.com/GonxKZ/interactive-learningBook/pull/3) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
-- [#4 feat(ortografia): corrige las tildes del grafo y comprueba que no cambia nada más](https://github.com/GonxKZ/interactive-learningBook/pull/4) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
-- [#2 feat(dominio): fija las decisiones de arquitectura y los tipos compartidos](https://github.com/GonxKZ/interactive-learningBook/pull/2) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
-- [#1 chore(repo): cimientos del proyecto y reglas que se comprueban solas](https://github.com/GonxKZ/interactive-learningBook/pull/1) · GonxKZ/interactive-learningBook · Cerrada · 16 dic 2026
+- [#32 feat(evidencia): genera ejemplos, los abre con abrirEvidencia y fija ejecuciones y rayos X](https://github.com/GonxKZ/interactive-learningBook/pull/32) · GonxKZ/interactive-learningBook · Cerrada · 16 dic 2026
+- [#43 feat(prosa): añade reglas de reparto del libro, figuras repetidas, ritmo, títulos y restos](https://github.com/GonxKZ/interactive-learningBook/pull/43) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
+- [#25 feat(prosa): revisa el estilo del texto visible con pnpm prosa](https://github.com/GonxKZ/interactive-learningBook/pull/25) · GonxKZ/interactive-learningBook · Cerrada · 16 dic 2026
+- [#35 feat(editorial): componentes en línea, fichas y cajón de fuentes](https://github.com/GonxKZ/interactive-learningBook/pull/35) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
+- [#49 feat(buscador): batería de 128 consultas reales, inglés británico y orden con palabras vacías](https://github.com/GonxKZ/interactive-learningBook/pull/49) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
 
 ### Commits públicos recientes
 
-- [Merge pull request #1 from GonxKZ/chore/cimientos](https://github.com/GonxKZ/interactive-learningBook/commit/91fc7e30fb0948e2e461f4e9680dc286d900b28d) · GonxKZ/interactive-learningBook · 16 dic 2026
-- [build: verifica en local lo mismo que en CI, cobertura incluida](https://github.com/GonxKZ/interactive-learningBook/commit/c0102f6f0877a3a62da9e97071ed350927c36b2f) · GonxKZ/interactive-learningBook · 16 dic 2026
-- [refactor(azar): elimina una rama inalcanzable al elegir](https://github.com/GonxKZ/interactive-learningBook/commit/d80008fc566086974d1e472d66aab42b05e8b263) · GonxKZ/interactive-learningBook · 16 dic 2026
-- [test: fija la semilla de las propiedades bajo mutation testing](https://github.com/GonxKZ/interactive-learningBook/commit/9fd2bec38bf83a0a07e286660b120764f60c68dd) · GonxKZ/interactive-learningBook · 16 dic 2026
-- [feat(azar): añade un generador pseudoaleatorio con semilla y sin estado oculto](https://github.com/GonxKZ/interactive-learningBook/commit/d00482fa759ce4779f9533ebe01e8998231be59e) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [Merge pull request #32 from GonxKZ/feat/evidencia](https://github.com/GonxKZ/interactive-learningBook/commit/dde1383ad4d6a93c2c1dbaaec02a5cf23e60bca7) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [Merge pull request #25 from GonxKZ/feat/revision-de-estilo](https://github.com/GonxKZ/interactive-learningBook/commit/221de096f18957347c22c1431f4a6ce512eaabd2) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [Merge pull request #11 from GonxKZ/feat/historia](https://github.com/GonxKZ/interactive-learningBook/commit/119e323ec169079f5adc801a3434ba6939afdc02) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [Merge pull request #10 from GonxKZ/feat/explorador-de-obras](https://github.com/GonxKZ/interactive-learningBook/commit/740ba73c830cc3871229bfffc24275aa03ea0aa3) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [Merge pull request #39 from GonxKZ/feat/correcciones-catalogo](https://github.com/GonxKZ/interactive-learningBook/commit/2a8593e957167e9d607db3f5cd747708e2c13584) · GonxKZ/interactive-learningBook · 16 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
@@ -57,19 +57,19 @@ Bytes de código en 66 de 66 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 38.8% | 212.874.756 |
-| Rust | 33.0% | 181.061.354 |
-| Python | 12.8% | 70.505.904 |
-| JavaScript | 4.3% | 23.653.231 |
-| Java | 4.1% | 22.233.153 |
-| C++ | 3.6% | 19.778.920 |
-| Shell | 0.7% | 3.600.306 |
+| TypeScript | 39.1% | 215.789.467 |
+| Rust | 32.8% | 181.061.827 |
+| Python | 12.8% | 70.507.813 |
+| JavaScript | 4.3% | 23.654.723 |
+| Java | 4.0% | 22.233.645 |
+| C++ | 3.6% | 19.779.377 |
+| Shell | 0.7% | 3.600.362 |
 | PLpgSQL | 0.6% | 3.500.386 |
-| CSS | 0.5% | 2.788.664 |
+| CSS | 0.5% | 2.794.326 |
 | PowerShell | 0.4% | 2.412.343 |
 | HTML | 0.4% | 2.080.144 |
 | Fluent | 0.2% | 1.183.132 |
-| C | 0.1% | 781.673 |
+| C | 0.1% | 781.908 |
 | Jupyter Notebook | 0.1% | 452.021 |
 | TeX | 0.1% | 424.593 |
 | Makefile | 0.1% | 391.187 |
@@ -86,4 +86,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 16/12/2026, 3:55:47 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 16/12/2026, 18:56:33 (Europe/Madrid). Actualización programada cada día.</sub>
