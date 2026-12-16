@@ -10,13 +10,13 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 15 dic 2025 al 15 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 16 dic 2025 al 16 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 39.487 |
-| Commits con desglose disponible | 35.344 |
-| Pull requests con desglose disponible | 1872 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 39.506 |
+| Commits con desglose disponible | 35.357 |
+| Pull requests con desglose disponible | 1877 |
 | Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
@@ -29,41 +29,41 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
+| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 16 dic 2026 |
 | [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 10 dic 2026 |
 | [GonxKZ/atllashabita](https://github.com/GonxKZ/atllashabita) | TypeScript | 20 jul 2026 |
 | [GonxKZ/MACARENA-IAJ](https://github.com/GonxKZ/MACARENA-IAJ) | Python | 12 mar 2026 |
 | [GonxKZ/ecc-learning-engine](https://github.com/GonxKZ/ecc-learning-engine) | C++ | 13 sept 2025 |
-| [GonxKZ/transcriptor-video-audio](https://github.com/GonxKZ/transcriptor-video-audio) | Python | 09 sept 2025 |
 
 ### PRs públicas recientes
 
-- [#897 feat(v15): ET-BLoM V2 (self-encoding half L//2, --v15-etblom-passes {2,3}, 4th+5th hostile audits CLEAN&#95;PASS, 100% cov)](https://github.com/GonxKZ/mars-titan/pull/897) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
-- [#896 feat(v15): dynamic ET-BLoM intermediate block depth for any autosized backbone&#95;layers](https://github.com/GonxKZ/mars-titan/pull/896) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
-- [#895 feat(v15): ET-BLoM (1+2 intermediate passes), 3rd hostile audit (10/10 + M07), mutation/differential suite &amp; LEEME](https://github.com/GonxKZ/mars-titan/pull/895) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
-- [#894 feat(v15): Frontier Pillars 1, 2 (toggleable SFT+RL), 3 (Blackwell fastpath), and 5 (DS1/DS2 auto-HPO)](https://github.com/GonxKZ/mars-titan/pull/894) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
-- [#893 fix(v15): 62.9x Triton Schulz inverse, -87% host syncs, split grad clip, and 10 hostile audit fixes](https://github.com/GonxKZ/mars-titan/pull/893) · GonxKZ/mars-titan · Cerrada · 10 dic 2026
+- [#5 feat(ambito-y-vida): añade el capítulo sobre ámbito, enlace, duración y vida útil](https://github.com/GonxKZ/interactive-learningBook/pull/5) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
+- [#3 build: prepara la aplicación web y sus contratos de interfaz](https://github.com/GonxKZ/interactive-learningBook/pull/3) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
+- [#4 feat(ortografia): corrige las tildes del grafo y comprueba que no cambia nada más](https://github.com/GonxKZ/interactive-learningBook/pull/4) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
+- [#2 feat(dominio): fija las decisiones de arquitectura y los tipos compartidos](https://github.com/GonxKZ/interactive-learningBook/pull/2) · GonxKZ/interactive-learningBook · Abierta · 16 dic 2026
+- [#1 chore(repo): cimientos del proyecto y reglas que se comprueban solas](https://github.com/GonxKZ/interactive-learningBook/pull/1) · GonxKZ/interactive-learningBook · Cerrada · 16 dic 2026
 
 ### Commits públicos recientes
 
-- [Merge pull request #897 from GonxKZ/v15-tier-a-foundations](https://github.com/GonxKZ/mars-titan/commit/2b3e3102e0257d17bcd31416b224dcef536696b0) · GonxKZ/mars-titan · 10 dic 2026
-- [feat(v15): ET-BLoM V2 (self-encoding L//2, 2/3 passes, QKV+expert sharing, 100% cov, 5th audit CLEAN](https://github.com/GonxKZ/mars-titan/commit/2621456091367968a75499b08dd6cc33211b56aa) · GonxKZ/mars-titan · 10 dic 2026
-- [Merge pull request #896 from GonxKZ/v15-tier-a-foundations](https://github.com/GonxKZ/mars-titan/commit/f8ccfa3a177185e983972d76b3224ea00ca93091) · GonxKZ/mars-titan · 10 dic 2026
-- [feat(v15): auto-scale ET-BLoM intermediate block depth for any autosized backbone&#95;layers](https://github.com/GonxKZ/mars-titan/commit/13a401e0a8a655a19536745fe67d7321601b6587) · GonxKZ/mars-titan · 10 dic 2026
-- [Merge pull request #895 from GonxKZ/v15-tier-a-foundations](https://github.com/GonxKZ/mars-titan/commit/d9dfd2d178ab84ec039ad1862ec8180beca5e4df) · GonxKZ/mars-titan · 10 dic 2026
+- [Merge pull request #1 from GonxKZ/chore/cimientos](https://github.com/GonxKZ/interactive-learningBook/commit/91fc7e30fb0948e2e461f4e9680dc286d900b28d) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [build: verifica en local lo mismo que en CI, cobertura incluida](https://github.com/GonxKZ/interactive-learningBook/commit/c0102f6f0877a3a62da9e97071ed350927c36b2f) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [refactor(azar): elimina una rama inalcanzable al elegir](https://github.com/GonxKZ/interactive-learningBook/commit/d80008fc566086974d1e472d66aab42b05e8b263) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [test: fija la semilla de las propiedades bajo mutation testing](https://github.com/GonxKZ/interactive-learningBook/commit/9fd2bec38bf83a0a07e286660b120764f60c68dd) · GonxKZ/interactive-learningBook · 16 dic 2026
+- [feat(azar): añade un generador pseudoaleatorio con semilla y sin estado oculto](https://github.com/GonxKZ/interactive-learningBook/commit/d00482fa759ce4779f9533ebe01e8998231be59e) · GonxKZ/interactive-learningBook · 16 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
-Bytes de código en 65 de 65 repositorios detectados, con 36 privados incluidos de forma agregada. Se incluyen repositorios archivados y forks, cuyas copias pueden repetir código. Se excluyen los lenguajes configurados como ruido. Estos bytes describen los repositorios, no la autoría de cada línea.
+Bytes de código en 66 de 66 repositorios detectados, con 36 privados incluidos de forma agregada. Se incluyen repositorios archivados y forks, cuyas copias pueden repetir código. Se excluyen los lenguajes configurados como ruido. Estos bytes describen los repositorios, no la autoría de cada línea.
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 38.8% | 212.854.942 |
+| TypeScript | 38.8% | 212.874.756 |
 | Rust | 33.0% | 181.061.354 |
 | Python | 12.8% | 70.505.904 |
-| JavaScript | 4.3% | 23.646.925 |
+| JavaScript | 4.3% | 23.653.231 |
 | Java | 4.1% | 22.233.153 |
 | C++ | 3.6% | 19.778.920 |
-| Shell | 0.7% | 3.600.157 |
+| Shell | 0.7% | 3.600.306 |
 | PLpgSQL | 0.6% | 3.500.386 |
 | CSS | 0.5% | 2.788.664 |
 | PowerShell | 0.4% | 2.412.343 |
@@ -86,4 +86,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 15/12/2026, 4:34:00 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 16/12/2026, 3:55:47 (Europe/Madrid). Actualización programada cada día.</sub>
