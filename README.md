@@ -10,13 +10,13 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 16 dic 2025 al 16 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 17 dic 2025 al 17 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 39.993 |
-| Commits con desglose disponible | 35.800 |
-| Pull requests con desglose disponible | 1921 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 40.453 |
+| Commits con desglose disponible | 36.256 |
+| Pull requests con desglose disponible | 1925 |
 | Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
@@ -29,7 +29,7 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
-| [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 16 dic 2026 |
+| [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 17 dic 2026 |
 | [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 16 dic 2026 |
 | [GonxKZ/atllashabita](https://github.com/GonxKZ/atllashabita) | TypeScript | 20 jul 2026 |
 | [GonxKZ/MACARENA-IAJ](https://github.com/GonxKZ/MACARENA-IAJ) | Python | 12 mar 2026 |
@@ -57,16 +57,16 @@ Bytes de código en 66 de 66 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 39.1% | 215.789.467 |
-| Rust | 32.8% | 181.061.827 |
-| Python | 12.8% | 70.507.813 |
-| JavaScript | 4.3% | 23.654.723 |
-| Java | 4.0% | 22.233.645 |
-| C++ | 3.6% | 19.779.377 |
-| Shell | 0.7% | 3.600.362 |
-| PLpgSQL | 0.6% | 3.500.386 |
-| CSS | 0.5% | 2.794.326 |
-| PowerShell | 0.4% | 2.412.343 |
+| TypeScript | 39.6% | 223.343.659 |
+| Rust | 32.9% | 185.788.984 |
+| Python | 12.5% | 70.528.555 |
+| JavaScript | 4.2% | 23.729.580 |
+| Java | 3.9% | 22.233.645 |
+| C++ | 3.5% | 19.779.377 |
+| Shell | 0.6% | 3.603.946 |
+| PLpgSQL | 0.6% | 3.574.591 |
+| CSS | 0.5% | 2.808.551 |
+| PowerShell | 0.4% | 2.412.335 |
 | HTML | 0.4% | 2.080.144 |
 | Fluent | 0.2% | 1.183.132 |
 | C | 0.1% | 781.908 |
@@ -86,4 +86,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 16/12/2026, 18:56:33 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 17/12/2026, 15:18:53 (Europe/Madrid). Actualización programada cada día.</sub>
