@@ -10,13 +10,13 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 18 dic 2025 al 18 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 19 dic 2025 al 19 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 40.516 |
-| Commits con desglose disponible | 36.308 |
-| Pull requests con desglose disponible | 1936 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 40.525 |
+| Commits con desglose disponible | 36.314 |
+| Pull requests con desglose disponible | 1939 |
 | Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
@@ -37,19 +37,19 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 ### PRs públicas recientes
 
+- [#908 feat(v15): exact 546/546 canonical 30-category indicator ledger (0 gaps, strict FP32/FP64)](https://github.com/GonxKZ/mars-titan/pull/908) · GonxKZ/mars-titan · Cerrada · 18 dic 2026
+- [#907 fix(v15): W10.6 Cautious AdamW bounded floor 0.5, eps=1e-6 &amp; 0-sync 5% trust-region cap](https://github.com/GonxKZ/mars-titan/pull/907) · GonxKZ/mars-titan · Cerrada · 18 dic 2026
+- [#906 feat(v15): W10/W10.5 fixes, F3 0-5D StridedBatchedGEMM, 4-level/30-domain observability &amp; Cap 16](https://github.com/GonxKZ/mars-titan/pull/906) · GonxKZ/mars-titan · Cerrada · 18 dic 2026
 - [#905 feat(v15): Wave 7 OIF-JEPA, TriGeo, PG-KKT-GP-RL, F1..F5 hooks &amp; Codex P0 seals](https://github.com/GonxKZ/mars-titan/pull/905) · GonxKZ/mars-titan · Cerrada · 18 dic 2026
 - [#904 docs(site): certify 97/97 make docs PASS and sanitized Cap 15 harvest](https://github.com/GonxKZ/mars-titan/pull/904) · GonxKZ/mars-titan · Cerrada · 17 dic 2026
-- [#903 docs(site): register Cap 15 milestone &amp; pass 97/97 make docs + check&#95;repository](https://github.com/GonxKZ/mars-titan/pull/903) · GonxKZ/mars-titan · Cerrada · 17 dic 2026
-- [#902 docs(v15): highlight JEPA+architecture in README, add Cap 15 real 3-GPU Blackwell harvest, and sync site](https://github.com/GonxKZ/mars-titan/pull/902) · GonxKZ/mars-titan · Cerrada · 17 dic 2026
-- [#901 perf(campaign): calibrate Phase 1 JEPA plateau tolerance above EMA 0.996 drift](https://github.com/GonxKZ/mars-titan/pull/901) · GonxKZ/mars-titan · Cerrada · 17 dic 2026
 
 ### Commits públicos recientes
 
-- [Merge pull request #905 from GonxKZ/develop](https://github.com/GonxKZ/mars-titan/commit/381cd972a1fcc3fdd58fc062ef6f6e313ecd2a1a) · GonxKZ/mars-titan · 18 dic 2026
-- [feat(v15): Wave 7 OIF-JEPA, TriGeo loss, PG-KKT-GP-RL, F1..F5 hooks &amp; Codex P0 seals](https://github.com/GonxKZ/mars-titan/commit/b0bba253e9becb67adee0b9056b052ca15dd08f2) · GonxKZ/mars-titan · 18 dic 2026
-- [Merge pull request #904 from GonxKZ/develop (97/97 make docs PASS)](https://github.com/GonxKZ/mars-titan/commit/d81b162cf5f325cec0c55a64669610f5767fcebe) · GonxKZ/mars-titan · 17 dic 2026
-- [docs(site): sanitize Cap 15 and certify 97/97 make docs + check&#95;repository PASS](https://github.com/GonxKZ/mars-titan/commit/88bc114c79c36cc6488c9eff8ac8ba4b969f2e68) · GonxKZ/mars-titan · 17 dic 2026
-- [Merge pull request #903 from GonxKZ/develop (97/97 make docs PASS)](https://github.com/GonxKZ/mars-titan/commit/24da1f6e3ae87bf9690a25d0f4cf923ce40f4394) · GonxKZ/mars-titan · 17 dic 2026
+- [Merge pull request #908 from GonxKZ/develop](https://github.com/GonxKZ/mars-titan/commit/b703536e05512c3df6b659422d3f4d82ed195a22) · GonxKZ/mars-titan · 18 dic 2026
+- [feat(v15): add exact 546/546 canonical 30-category indicator ledger (539 FP64 measured + 7 strict-FP](https://github.com/GonxKZ/mars-titan/commit/f963fad8cd166109c968d407b77da888b9454185) · GonxKZ/mars-titan · 18 dic 2026
+- [Merge pull request #907 from GonxKZ/develop](https://github.com/GonxKZ/mars-titan/commit/d7699cd4720a0d7780bbee508f6749a75028f275) · GonxKZ/mars-titan · 18 dic 2026
+- [fix(v15): cure Cautious AdamW 1000x shock blowup (floor 0.5), eps=1e-6 &amp; 0-sync 5% trust-region cap](https://github.com/GonxKZ/mars-titan/commit/a601c5313bb158f16b9ec4f1ec5bff9d8d87efbb) · GonxKZ/mars-titan · 18 dic 2026
+- [Merge pull request #906 from GonxKZ/develop](https://github.com/GonxKZ/mars-titan/commit/a9aef9855c5e8a4b97c9b4a85b98a07a53023f03) · GonxKZ/mars-titan · 18 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
@@ -57,10 +57,10 @@ Bytes de código en 66 de 66 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 38.2% | 223.343.659 |
-| Rust | 31.8% | 185.795.154 |
-| Python | 15.5% | 90.556.752 |
-| JavaScript | 4.1% | 23.840.258 |
+| TypeScript | 38.1% | 223.343.659 |
+| Rust | 31.7% | 185.795.154 |
+| Python | 15.6% | 91.178.048 |
+| JavaScript | 4.1% | 23.841.495 |
 | Java | 3.8% | 22.233.645 |
 | C++ | 3.5% | 20.378.672 |
 | Shell | 0.6% | 3.622.967 |
@@ -86,4 +86,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 18/12/2026, 14:49:33 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 19/12/2026, 14:13:03 (Europe/Madrid). Actualización programada cada día.</sub>
