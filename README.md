@@ -10,13 +10,13 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 21 dic 2025 al 21 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 22 dic 2025 al 22 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 40.525 |
-| Commits con desglose disponible | 36.314 |
-| Pull requests con desglose disponible | 1939 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 43.034 |
+| Commits con desglose disponible | 38.530 |
+| Pull requests con desglose disponible | 2232 |
 | Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
@@ -29,27 +29,27 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
+| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 22 dic 2026 |
 | [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 18 dic 2026 |
-| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 16 dic 2026 |
 | [GonxKZ/atllashabita](https://github.com/GonxKZ/atllashabita) | TypeScript | 20 jul 2026 |
 | [GonxKZ/MACARENA-IAJ](https://github.com/GonxKZ/MACARENA-IAJ) | Python | 12 mar 2026 |
 | [GonxKZ/ecc-learning-engine](https://github.com/GonxKZ/ecc-learning-engine) | C++ | 13 sept 2025 |
 
 ### PRs públicas recientes
 
-- [#908 feat(v15): exact 546/546 canonical 30-category indicator ledger (0 gaps, strict FP32/FP64)](https://github.com/GonxKZ/mars-titan/pull/908) · GonxKZ/mars-titan · Cerrada · 18 dic 2026
-- [#907 fix(v15): W10.6 Cautious AdamW bounded floor 0.5, eps=1e-6 &amp; 0-sync 5% trust-region cap](https://github.com/GonxKZ/mars-titan/pull/907) · GonxKZ/mars-titan · Cerrada · 18 dic 2026
-- [#906 feat(v15): W10/W10.5 fixes, F3 0-5D StridedBatchedGEMM, 4-level/30-domain observability &amp; Cap 16](https://github.com/GonxKZ/mars-titan/pull/906) · GonxKZ/mars-titan · Cerrada · 18 dic 2026
-- [#905 feat(v15): Wave 7 OIF-JEPA, TriGeo, PG-KKT-GP-RL, F1..F5 hooks &amp; Codex P0 seals](https://github.com/GonxKZ/mars-titan/pull/905) · GonxKZ/mars-titan · Cerrada · 18 dic 2026
-- [#904 docs(site): certify 97/97 make docs PASS and sanitized Cap 15 harvest](https://github.com/GonxKZ/mars-titan/pull/904) · GonxKZ/mars-titan · Cerrada · 17 dic 2026
+- [#205 feat(laboratorios): comprueba que cada dibujo enseña lo que dice su motor y cabe en su página](https://github.com/GonxKZ/interactive-learningBook/pull/205) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
+- [#208 feat(sin-sistema-operativo): las dos láminas en tres dimensiones](https://github.com/GonxKZ/interactive-learningBook/pull/208) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
+- [#193 feat(arranque-sin-sistema): del botón de encendido a main](https://github.com/GonxKZ/interactive-learningBook/pull/193) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
+- [#319 feat(laminas): levanta del papel el multiplexor, el decodificador y la ALU](https://github.com/GonxKZ/interactive-learningBook/pull/319) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
+- [#283 feat(cache): levanta en papel la lámina de la caché asociativa](https://github.com/GonxKZ/interactive-learningBook/pull/283) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
 
 ### Commits públicos recientes
 
-- [Merge pull request #908 from GonxKZ/develop](https://github.com/GonxKZ/mars-titan/commit/b703536e05512c3df6b659422d3f4d82ed195a22) · GonxKZ/mars-titan · 18 dic 2026
-- [feat(v15): add exact 546/546 canonical 30-category indicator ledger (539 FP64 measured + 7 strict-FP](https://github.com/GonxKZ/mars-titan/commit/f963fad8cd166109c968d407b77da888b9454185) · GonxKZ/mars-titan · 18 dic 2026
-- [Merge pull request #907 from GonxKZ/develop](https://github.com/GonxKZ/mars-titan/commit/d7699cd4720a0d7780bbee508f6749a75028f275) · GonxKZ/mars-titan · 18 dic 2026
-- [fix(v15): cure Cautious AdamW 1000x shock blowup (floor 0.5), eps=1e-6 &amp; 0-sync 5% trust-region cap](https://github.com/GonxKZ/mars-titan/commit/a601c5313bb158f16b9ec4f1ec5bff9d8d87efbb) · GonxKZ/mars-titan · 18 dic 2026
-- [Merge pull request #906 from GonxKZ/develop](https://github.com/GonxKZ/mars-titan/commit/a9aef9855c5e8a4b97c9b4a85b98a07a53023f03) · GonxKZ/mars-titan · 18 dic 2026
+- [Merge pull request #139 from GonxKZ/feat/capitulo-del-archivo-al-proceso](https://github.com/GonxKZ/interactive-learningBook/commit/3062bb6f9ac59c67d5e6b688799c21bf89c4bbaf) · GonxKZ/interactive-learningBook · 22 dic 2026
+- [Merge pull request #310 from GonxKZ/refactor/contrato-de-los-montajes](https://github.com/GonxKZ/interactive-learningBook/commit/b0ebca5a0201abf5b0e934b5eb04c4dea837bd3a) · GonxKZ/interactive-learningBook · 22 dic 2026
+- [Merge pull request #258 from GonxKZ/feat/lab07-cuatro-maneras](https://github.com/GonxKZ/interactive-learningBook/commit/88976665090ad6f95683cab55e836ee6ce13f722) · GonxKZ/interactive-learningBook · 22 dic 2026
+- [Merge pull request #43 from GonxKZ/feat/prosa-reparto-y-senales](https://github.com/GonxKZ/interactive-learningBook/commit/9f805944d0b4175d56be9a8f5fe104a49e63bd83) · GonxKZ/interactive-learningBook · 22 dic 2026
+- [Merge pull request #286 from GonxKZ/fix/exponentes-de-una-sola-letra](https://github.com/GonxKZ/interactive-learningBook/commit/5c6a56e2f25bb46ead511c4962b7579f77a7c908) · GonxKZ/interactive-learningBook · 22 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
@@ -57,23 +57,25 @@ Bytes de código en 66 de 66 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 38.1% | 223.343.659 |
-| Rust | 31.7% | 185.795.154 |
-| Python | 15.6% | 91.178.048 |
-| JavaScript | 4.1% | 23.841.495 |
-| Java | 3.8% | 22.233.645 |
-| C++ | 3.5% | 20.378.672 |
-| Shell | 0.6% | 3.622.967 |
+| TypeScript | 39.2% | 235.732.088 |
+| Rust | 30.9% | 185.804.690 |
+| Python | 15.2% | 91.384.614 |
+| JavaScript | 4.0% | 23.842.620 |
+| Java | 3.7% | 22.249.012 |
+| C++ | 3.4% | 20.481.629 |
+| Shell | 0.6% | 3.645.945 |
 | PLpgSQL | 0.6% | 3.574.591 |
-| CSS | 0.5% | 2.812.069 |
+| CSS | 0.5% | 2.995.417 |
+| MDX | 0.4% | 2.442.731 |
 | PowerShell | 0.4% | 2.412.335 |
-| HTML | 0.4% | 2.082.398 |
+| HTML | 0.4% | 2.155.646 |
+| C | 0.2% | 1.417.247 |
 | Fluent | 0.2% | 1.183.132 |
-| C | 0.1% | 781.908 |
 | Jupyter Notebook | 0.1% | 492.347 |
 | TeX | 0.1% | 424.593 |
 | Makefile | 0.1% | 393.309 |
 | C# | 0.1% | 357.062 |
+| Astro | 0.1% | 325.806 |
 
 Consulta autenticada de repositorios accesibles al token personal.
 
@@ -86,4 +88,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 21/12/2026, 17:50:37 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 22/12/2026, 16:05:51 (Europe/Madrid). Actualización programada cada día.</sub>
