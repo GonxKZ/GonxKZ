@@ -10,13 +10,13 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 22 dic 2025 al 22 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 23 dic 2025 al 23 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 43.034 |
-| Commits con desglose disponible | 38.530 |
-| Pull requests con desglose disponible | 2232 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 48.886 |
+| Commits con desglose disponible | 43.960 |
+| Pull requests con desglose disponible | 2654 |
 | Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
@@ -29,7 +29,7 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
-| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 22 dic 2026 |
+| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 23 dic 2026 |
 | [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 18 dic 2026 |
 | [GonxKZ/atllashabita](https://github.com/GonxKZ/atllashabita) | TypeScript | 20 jul 2026 |
 | [GonxKZ/MACARENA-IAJ](https://github.com/GonxKZ/MACARENA-IAJ) | Python | 12 mar 2026 |
@@ -37,19 +37,19 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 ### PRs públicas recientes
 
-- [#205 feat(laboratorios): comprueba que cada dibujo enseña lo que dice su motor y cabe en su página](https://github.com/GonxKZ/interactive-learningBook/pull/205) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
-- [#208 feat(sin-sistema-operativo): las dos láminas en tres dimensiones](https://github.com/GonxKZ/interactive-learningBook/pull/208) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
-- [#193 feat(arranque-sin-sistema): del botón de encendido a main](https://github.com/GonxKZ/interactive-learningBook/pull/193) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
-- [#319 feat(laminas): levanta del papel el multiplexor, el decodificador y la ALU](https://github.com/GonxKZ/interactive-learningBook/pull/319) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
-- [#283 feat(cache): levanta en papel la lámina de la caché asociativa](https://github.com/GonxKZ/interactive-learningBook/pull/283) · GonxKZ/interactive-learningBook · Abierta · 22 dic 2026
+- [#764 feat(contenido): recolección por generaciones, barreras y puntos seguros](https://github.com/GonxKZ/interactive-learningBook/pull/764) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#758 feat(v7): tres dimensiones sin GPU](https://github.com/GonxKZ/interactive-learningBook/pull/758) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#152 feat(especulacion-y-spectre): el capítulo de lo que se queda en la caché](https://github.com/GonxKZ/interactive-learningBook/pull/152) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#151 feat(prediccion-de-saltos): añade el capítulo sobre cómo adivina los saltos el procesador](https://github.com/GonxKZ/interactive-learningBook/pull/151) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#759 feat(dibujo-dirigido-por-gpu): el capítulo «La GPU decide qué dibujar»](https://github.com/GonxKZ/interactive-learningBook/pull/759) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
 
 ### Commits públicos recientes
 
-- [Merge pull request #139 from GonxKZ/feat/capitulo-del-archivo-al-proceso](https://github.com/GonxKZ/interactive-learningBook/commit/3062bb6f9ac59c67d5e6b688799c21bf89c4bbaf) · GonxKZ/interactive-learningBook · 22 dic 2026
-- [Merge pull request #310 from GonxKZ/refactor/contrato-de-los-montajes](https://github.com/GonxKZ/interactive-learningBook/commit/b0ebca5a0201abf5b0e934b5eb04c4dea837bd3a) · GonxKZ/interactive-learningBook · 22 dic 2026
-- [Merge pull request #258 from GonxKZ/feat/lab07-cuatro-maneras](https://github.com/GonxKZ/interactive-learningBook/commit/88976665090ad6f95683cab55e836ee6ce13f722) · GonxKZ/interactive-learningBook · 22 dic 2026
-- [Merge pull request #43 from GonxKZ/feat/prosa-reparto-y-senales](https://github.com/GonxKZ/interactive-learningBook/commit/9f805944d0b4175d56be9a8f5fe104a49e63bd83) · GonxKZ/interactive-learningBook · 22 dic 2026
-- [Merge pull request #286 from GonxKZ/fix/exponentes-de-una-sola-letra](https://github.com/GonxKZ/interactive-learningBook/commit/5c6a56e2f25bb46ead511c4962b7579f77a7c908) · GonxKZ/interactive-learningBook · 22 dic 2026
+- [Merge pull request #753 from GonxKZ/test/lote-22](https://github.com/GonxKZ/interactive-learningBook/commit/2f0c017d0384bc0047b227c6251ba5cc2e774169) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [docs(estado): cuenta los capítulos nuevos](https://github.com/GonxKZ/interactive-learningBook/commit/581fbac2f8ca720c3449795d1ad7841aad60c20f) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [Merge pull request #747](https://github.com/GonxKZ/interactive-learningBook/commit/d7ed1c07ee2c64ec6f38af2f5b6abe838c89c231) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [Merge pull request #737](https://github.com/GonxKZ/interactive-learningBook/commit/d35a8727f7c312e8246558c0e3aee08604e0f67c) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [Merge pull request #752](https://github.com/GonxKZ/interactive-learningBook/commit/949c59abcb704d8caeaa8937744a99e574da8911) · GonxKZ/interactive-learningBook · 23 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
@@ -57,25 +57,26 @@ Bytes de código en 66 de 66 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 39.2% | 235.732.088 |
-| Rust | 30.9% | 185.804.690 |
-| Python | 15.2% | 91.384.614 |
-| JavaScript | 4.0% | 23.842.620 |
-| Java | 3.7% | 22.249.012 |
-| C++ | 3.4% | 20.481.629 |
-| Shell | 0.6% | 3.645.945 |
-| PLpgSQL | 0.6% | 3.574.591 |
-| CSS | 0.5% | 2.995.417 |
-| MDX | 0.4% | 2.442.731 |
-| PowerShell | 0.4% | 2.412.335 |
-| HTML | 0.4% | 2.155.646 |
-| C | 0.2% | 1.417.247 |
+| TypeScript | 41.1% | 266.913.433 |
+| Rust | 28.9% | 187.801.982 |
+| Python | 14.3% | 92.467.718 |
+| JavaScript | 3.7% | 23.863.601 |
+| C++ | 3.5% | 22.526.940 |
+| Java | 3.5% | 22.489.786 |
+| MDX | 1.6% | 10.231.668 |
+| CSS | 0.6% | 3.971.775 |
+| Shell | 0.6% | 3.737.285 |
+| PLpgSQL | 0.6% | 3.581.739 |
+| PowerShell | 0.4% | 2.412.342 |
+| HTML | 0.3% | 2.162.134 |
+| C | 0.3% | 2.112.505 |
 | Fluent | 0.2% | 1.183.132 |
+| Astro | 0.1% | 499.636 |
 | Jupyter Notebook | 0.1% | 492.347 |
+| Cuda | 0.1% | 457.017 |
 | TeX | 0.1% | 424.593 |
-| Makefile | 0.1% | 393.309 |
+| Makefile | 0.1% | 393.608 |
 | C# | 0.1% | 357.062 |
-| Astro | 0.1% | 325.806 |
 
 Consulta autenticada de repositorios accesibles al token personal.
 
@@ -88,4 +89,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 22/12/2026, 16:05:51 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 23/12/2026, 15:51:42 (Europe/Madrid). Actualización programada cada día.</sub>
