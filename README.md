@@ -10,13 +10,13 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 23 dic 2025 al 23 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 24 dic 2025 al 24 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 48.886 |
-| Commits con desglose disponible | 43.960 |
-| Pull requests con desglose disponible | 2654 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 49.610 |
+| Commits con desglose disponible | 44.627 |
+| Pull requests con desglose disponible | 2711 |
 | Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
@@ -37,19 +37,19 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 ### PRs públicas recientes
 
-- [#764 feat(contenido): recolección por generaciones, barreras y puntos seguros](https://github.com/GonxKZ/interactive-learningBook/pull/764) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
-- [#758 feat(v7): tres dimensiones sin GPU](https://github.com/GonxKZ/interactive-learningBook/pull/758) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
-- [#152 feat(especulacion-y-spectre): el capítulo de lo que se queda en la caché](https://github.com/GonxKZ/interactive-learningBook/pull/152) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
-- [#151 feat(prediccion-de-saltos): añade el capítulo sobre cómo adivina los saltos el procesador](https://github.com/GonxKZ/interactive-learningBook/pull/151) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
-- [#759 feat(dibujo-dirigido-por-gpu): el capítulo «La GPU decide qué dibujar»](https://github.com/GonxKZ/interactive-learningBook/pull/759) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#464 feat(lab02): dibuja el núcleo fuera de orden, con su búfer de reordenación](https://github.com/GonxKZ/interactive-learningBook/pull/464) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#511 fix(laboratorio): la página no se mueve al empezar tu propia historia](https://github.com/GonxKZ/interactive-learningBook/pull/511) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#821 feat(simd-a-mano): SIMD escrito a mano, de las intrínsecas al micronúcleo](https://github.com/GonxKZ/interactive-learningBook/pull/821) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#820 feat(contenido): ocho capítulos y páginas sin huecos](https://github.com/GonxKZ/interactive-learningBook/pull/820) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#811 feat(contenido): qué ve un hilo de la GPU de lo que escribe otro](https://github.com/GonxKZ/interactive-learningBook/pull/811) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
 
 ### Commits públicos recientes
 
-- [Merge pull request #753 from GonxKZ/test/lote-22](https://github.com/GonxKZ/interactive-learningBook/commit/2f0c017d0384bc0047b227c6251ba5cc2e774169) · GonxKZ/interactive-learningBook · 23 dic 2026
-- [docs(estado): cuenta los capítulos nuevos](https://github.com/GonxKZ/interactive-learningBook/commit/581fbac2f8ca720c3449795d1ad7841aad60c20f) · GonxKZ/interactive-learningBook · 23 dic 2026
-- [Merge pull request #747](https://github.com/GonxKZ/interactive-learningBook/commit/d7ed1c07ee2c64ec6f38af2f5b6abe838c89c231) · GonxKZ/interactive-learningBook · 23 dic 2026
-- [Merge pull request #737](https://github.com/GonxKZ/interactive-learningBook/commit/d35a8727f7c312e8246558c0e3aee08604e0f67c) · GonxKZ/interactive-learningBook · 23 dic 2026
-- [Merge pull request #752](https://github.com/GonxKZ/interactive-learningBook/commit/949c59abcb704d8caeaa8937744a99e574da8911) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [Merge pull request #798 from GonxKZ/test/lote-26](https://github.com/GonxKZ/interactive-learningBook/commit/782b2d1805627ecd82aa2335bf61f6e2d56f8e66) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [test(biblioteca): cuenta la corrección de la clase de CMU](https://github.com/GonxKZ/interactive-learningBook/commit/33f4c97c43334678cc3d0f2d815366e9c8639cee) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [style(contenido): quita dos avisos de tipos en las pruebas y en las reglas de L](https://github.com/GonxKZ/interactive-learningBook/commit/cf5e16b9741916b6fb8d23161a75bd48b42147ef) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [fix(contenido): un atributo de C++26 se escribe como código](https://github.com/GonxKZ/interactive-learningBook/commit/178610d8af43e28a0ad03ef61eae90002ba5b04c) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [style(simuladores): el formato de un motor nuevo](https://github.com/GonxKZ/interactive-learningBook/commit/c2561c1e984a2a10de91e0ac2c3eb3640779410e) · GonxKZ/interactive-learningBook · 23 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
@@ -57,23 +57,23 @@ Bytes de código en 66 de 66 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 41.1% | 266.913.433 |
-| Rust | 28.9% | 187.801.982 |
-| Python | 14.3% | 92.467.718 |
-| JavaScript | 3.7% | 23.863.601 |
-| C++ | 3.5% | 22.526.940 |
-| Java | 3.5% | 22.489.786 |
-| MDX | 1.6% | 10.231.668 |
-| CSS | 0.6% | 3.971.775 |
-| Shell | 0.6% | 3.737.285 |
-| PLpgSQL | 0.6% | 3.581.739 |
+| TypeScript | 41.2% | 269.817.776 |
+| Rust | 28.7% | 188.187.891 |
+| Python | 14.1% | 92.621.378 |
+| JavaScript | 3.6% | 23.896.798 |
+| C++ | 3.5% | 23.159.993 |
+| Java | 3.4% | 22.516.209 |
+| MDX | 1.8% | 11.882.163 |
+| CSS | 0.6% | 4.029.867 |
+| Shell | 0.6% | 3.759.787 |
+| PLpgSQL | 0.5% | 3.581.739 |
 | PowerShell | 0.4% | 2.412.342 |
-| HTML | 0.3% | 2.162.134 |
-| C | 0.3% | 2.112.505 |
+| C | 0.3% | 2.235.897 |
+| HTML | 0.3% | 2.162.655 |
 | Fluent | 0.2% | 1.183.132 |
-| Astro | 0.1% | 499.636 |
+| Cuda | 0.1% | 554.647 |
+| Astro | 0.1% | 502.492 |
 | Jupyter Notebook | 0.1% | 492.347 |
-| Cuda | 0.1% | 457.017 |
 | TeX | 0.1% | 424.593 |
 | Makefile | 0.1% | 393.608 |
 | C# | 0.1% | 357.062 |
@@ -89,4 +89,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 23/12/2026, 15:51:42 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 24/12/2026, 15:49:28 (Europe/Madrid). Actualización programada cada día.</sub>
