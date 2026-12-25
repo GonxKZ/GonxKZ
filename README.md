@@ -10,13 +10,13 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 24 dic 2025 al 24 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 25 dic 2025 al 25 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 49.610 |
-| Commits con desglose disponible | 44.627 |
-| Pull requests con desglose disponible | 2711 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 50.755 |
+| Commits con desglose disponible | 45.671 |
+| Pull requests con desglose disponible | 2804 |
 | Issues con desglose disponible | 2038 |
 | Revisiones de PR con desglose disponible | 228 |
 | Contribuciones privadas sin desglose | 0 |
@@ -29,50 +29,50 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
-| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 23 dic 2026 |
-| [GonxKZ/mars-titan](https://github.com/GonxKZ/mars-titan) | Python | 18 dic 2026 |
-| [GonxKZ/atllashabita](https://github.com/GonxKZ/atllashabita) | TypeScript | 20 jul 2026 |
-| [GonxKZ/MACARENA-IAJ](https://github.com/GonxKZ/MACARENA-IAJ) | Python | 12 mar 2026 |
-| [GonxKZ/ecc-learning-engine](https://github.com/GonxKZ/ecc-learning-engine) | C++ | 13 sept 2025 |
+| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 25 dic 2026 |
+| [GonxKZ/agentsentinel-agentic-security-evaluation](https://github.com/GonxKZ/agentsentinel-agentic-security-evaluation) | Sin clasificar | 25 dic 2026 |
+| [GonxKZ/edgeforge-efficient-ai-inference](https://github.com/GonxKZ/edgeforge-efficient-ai-inference) | Sin clasificar | 24 dic 2026 |
+| [GonxKZ/swarmops-multi-agent-deep-reinforcement-learning](https://github.com/GonxKZ/swarmops-multi-agent-deep-reinforcement-learning) | Sin clasificar | 24 dic 2026 |
+| [GonxKZ/atlas-distributed-data-ml-platform](https://github.com/GonxKZ/atlas-distributed-data-ml-platform) | Sin clasificar | 24 dic 2026 |
 
 ### PRs públicas recientes
 
-- [#464 feat(lab02): dibuja el núcleo fuera de orden, con su búfer de reordenación](https://github.com/GonxKZ/interactive-learningBook/pull/464) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
-- [#511 fix(laboratorio): la página no se mueve al empezar tu propia historia](https://github.com/GonxKZ/interactive-learningBook/pull/511) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
-- [#821 feat(simd-a-mano): SIMD escrito a mano, de las intrínsecas al micronúcleo](https://github.com/GonxKZ/interactive-learningBook/pull/821) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
-- [#820 feat(contenido): ocho capítulos y páginas sin huecos](https://github.com/GonxKZ/interactive-learningBook/pull/820) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
-- [#811 feat(contenido): qué ve un hilo de la GPU de lo que escribe otro](https://github.com/GonxKZ/interactive-learningBook/pull/811) · GonxKZ/interactive-learningBook · Abierta · 23 dic 2026
+- [#215 feat(apertura): abre el libro por la tapa y saca una película del primer grabado](https://github.com/GonxKZ/interactive-learningBook/pull/215) · GonxKZ/interactive-learningBook · Abierta · 25 dic 2026
+- [#911 feat(simuladores): averiguar un tipo, y un programa que escribe programas](https://github.com/GonxKZ/interactive-learningBook/pull/911) · GonxKZ/interactive-learningBook · Abierta · 25 dic 2026
+- [#914 feat(laminas): cuatro dibujos de textos, streams y cuentas perezosas](https://github.com/GonxKZ/interactive-learningBook/pull/914) · GonxKZ/interactive-learningBook · Abierta · 25 dic 2026
+- [#908 fix(libro): una solución larga no deja media página en blanco antes que ella](https://github.com/GonxKZ/interactive-learningBook/pull/908) · GonxKZ/interactive-learningBook · Abierta · 25 dic 2026
+- [#884 feat(simuladores): se ven por dentro una llamada al sistema, los procesos de una línea y la CPU mínima](https://github.com/GonxKZ/interactive-learningBook/pull/884) · GonxKZ/interactive-learningBook · Abierta · 25 dic 2026
 
 ### Commits públicos recientes
 
-- [Merge pull request #798 from GonxKZ/test/lote-26](https://github.com/GonxKZ/interactive-learningBook/commit/782b2d1805627ecd82aa2335bf61f6e2d56f8e66) · GonxKZ/interactive-learningBook · 23 dic 2026
-- [test(biblioteca): cuenta la corrección de la clase de CMU](https://github.com/GonxKZ/interactive-learningBook/commit/33f4c97c43334678cc3d0f2d815366e9c8639cee) · GonxKZ/interactive-learningBook · 23 dic 2026
-- [style(contenido): quita dos avisos de tipos en las pruebas y en las reglas de L](https://github.com/GonxKZ/interactive-learningBook/commit/cf5e16b9741916b6fb8d23161a75bd48b42147ef) · GonxKZ/interactive-learningBook · 23 dic 2026
-- [fix(contenido): un atributo de C++26 se escribe como código](https://github.com/GonxKZ/interactive-learningBook/commit/178610d8af43e28a0ad03ef61eae90002ba5b04c) · GonxKZ/interactive-learningBook · 23 dic 2026
-- [style(simuladores): el formato de un motor nuevo](https://github.com/GonxKZ/interactive-learningBook/commit/c2561c1e984a2a10de91e0ac2c3eb3640779410e) · GonxKZ/interactive-learningBook · 23 dic 2026
+- [Merge pull request #879 from GonxKZ/test/lote-32](https://github.com/GonxKZ/interactive-learningBook/commit/6b70fff38c0b8dd219ca8cf49cedc00c7479ec65) · GonxKZ/interactive-learningBook · 25 dic 2026
+- [test(construccion): un atributo de C++ escrito en un dibujo no es un término sin enlazar](https://github.com/GonxKZ/interactive-learningBook/commit/94462528b3d9f4f8c2ea8c1db218f63ae53abdf2) · GonxKZ/interactive-learningBook · 25 dic 2026
+- [test(simuladores): un número que se escribe en el dibujo se cambia por otro](https://github.com/GonxKZ/interactive-learningBook/commit/2cd9ea5c9e4bb44917f8742f294e6e87113339ce) · GonxKZ/interactive-learningBook · 25 dic 2026
+- [test(laminas): las distancias de cada vuelta se leen en la pieza que las lleva ahora](https://github.com/GonxKZ/interactive-learningBook/commit/2dbf44592f031d808924b7a74d858335b1ee40c2) · GonxKZ/interactive-learningBook · 25 dic 2026
+- [fix(ontologia): el falso amigo de la igualdad se escribe sin marcas](https://github.com/GonxKZ/interactive-learningBook/commit/9fe970b43ad3d67897b22c90822dbb1dbc513888) · GonxKZ/interactive-learningBook · 25 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
-Bytes de código en 66 de 66 repositorios detectados, con 36 privados incluidos de forma agregada. Se incluyen repositorios archivados y forks, cuyas copias pueden repetir código. Se excluyen los lenguajes configurados como ruido. Estos bytes describen los repositorios, no la autoría de cada línea.
+Bytes de código en 74 de 74 repositorios detectados, con 36 privados incluidos de forma agregada. Se incluyen repositorios archivados y forks, cuyas copias pueden repetir código. Se excluyen los lenguajes configurados como ruido. Estos bytes describen los repositorios, no la autoría de cada línea.
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 41.2% | 269.817.776 |
-| Rust | 28.7% | 188.187.891 |
-| Python | 14.1% | 92.621.378 |
+| TypeScript | 41.4% | 273.524.803 |
+| Rust | 28.5% | 188.193.186 |
+| Python | 14.0% | 92.714.393 |
 | JavaScript | 3.6% | 23.896.798 |
-| C++ | 3.5% | 23.159.993 |
-| Java | 3.4% | 22.516.209 |
-| MDX | 1.8% | 11.882.163 |
-| CSS | 0.6% | 4.029.867 |
-| Shell | 0.6% | 3.759.787 |
+| C++ | 3.6% | 23.893.511 |
+| Java | 3.4% | 22.526.644 |
+| MDX | 1.9% | 12.792.926 |
+| CSS | 0.7% | 4.399.299 |
+| Shell | 0.6% | 3.778.394 |
 | PLpgSQL | 0.5% | 3.581.739 |
 | PowerShell | 0.4% | 2.412.342 |
-| C | 0.3% | 2.235.897 |
-| HTML | 0.3% | 2.162.655 |
+| C | 0.4% | 2.353.386 |
+| HTML | 0.3% | 2.163.593 |
 | Fluent | 0.2% | 1.183.132 |
-| Cuda | 0.1% | 554.647 |
-| Astro | 0.1% | 502.492 |
+| Cuda | 0.1% | 648.984 |
+| Astro | 0.1% | 516.995 |
 | Jupyter Notebook | 0.1% | 492.347 |
 | TeX | 0.1% | 424.593 |
 | Makefile | 0.1% | 393.608 |
@@ -89,4 +89,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 24/12/2026, 15:49:28 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 25/12/2026, 15:44:54 (Europe/Madrid). Actualización programada cada día.</sub>
