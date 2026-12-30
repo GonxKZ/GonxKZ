@@ -10,15 +10,15 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 28 dic 2025 al 28 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 30 dic 2025 al 30 dic 2026. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 52.276 |
-| Commits con desglose disponible | 46.998 |
-| Pull requests con desglose disponible | 2949 |
-| Issues con desglose disponible | 2069 |
-| Revisiones de PR con desglose disponible | 246 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 54.872 |
+| Commits con desglose disponible | 49.431 |
+| Pull requests con desglose disponible | 3033 |
+| Issues con desglose disponible | 2118 |
+| Revisiones de PR con desglose disponible | 276 |
 | Contribuciones privadas sin desglose | 0 |
 
 Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub no permite clasificarlas aquí como commits, PRs o issues. Los detalles de actividad que aparecen debajo son públicos.
@@ -29,27 +29,27 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
-| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 28 dic 2026 |
-| [GonxKZ/ecc-learning-engine](https://github.com/GonxKZ/ecc-learning-engine) | C++ | 28 dic 2026 |
-| [GonxKZ/disksense64](https://github.com/GonxKZ/disksense64) | C++ | 28 dic 2026 |
-| [GonxKZ/transcriptor-video-audio](https://github.com/GonxKZ/transcriptor-video-audio) | Python | 28 dic 2026 |
-| [GonxKZ/edgeforge-efficient-ai-inference](https://github.com/GonxKZ/edgeforge-efficient-ai-inference) | Sin clasificar | 28 dic 2026 |
+| [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 30 dic 2026 |
+| [GonxKZ/energypilot-safe-deep-reinforcement-learning](https://github.com/GonxKZ/energypilot-safe-deep-reinforcement-learning) | Python | 30 dic 2026 |
+| [GonxKZ/neurophm-self-supervised-predictive-maintenance](https://github.com/GonxKZ/neurophm-self-supervised-predictive-maintenance) | Python | 30 dic 2026 |
+| [GonxKZ/compiler-cpp](https://github.com/GonxKZ/compiler-cpp) | C++ | 30 dic 2026 |
+| [GonxKZ/swarmops-multi-agent-deep-reinforcement-learning](https://github.com/GonxKZ/swarmops-multi-agent-deep-reinforcement-learning) | Python | 30 dic 2026 |
 
 ### PRs públicas recientes
 
-- [#999 feat(laminas): se explican enteras las cinco primeras láminas de arquitectura y patrones](https://github.com/GonxKZ/interactive-learningBook/pull/999) · GonxKZ/interactive-learningBook · Abierta · 28 dic 2026
-- [#6 chore: remove second implementations that nothing in the engine uses](https://github.com/GonxKZ/ecc-learning-engine/pull/6) · GonxKZ/ecc-learning-engine · Abierta · 28 dic 2026
-- [#992 fix(libro): un relato que no cabe se lee hasta el final, y dice en qué hoja va](https://github.com/GonxKZ/interactive-learningBook/pull/992) · GonxKZ/interactive-learningBook · Abierta · 28 dic 2026
-- [#1021 feat(laminas): árboles, montículo, listas y promesas de progreso, explicados pieza a pieza](https://github.com/GonxKZ/interactive-learningBook/pull/1021) · GonxKZ/interactive-learningBook · Abierta · 28 dic 2026
-- [#8 feat(cli): parse options strictly, return exit codes and print JSON](https://github.com/GonxKZ/disksense64/pull/8) · GonxKZ/disksense64 · Abierta · 28 dic 2026
+- [#6 feat(environment): add training, records and the CityLearn judge](https://github.com/GonxKZ/energypilot-safe-deep-reinforcement-learning/pull/6) · GonxKZ/energypilot-safe-deep-reinforcement-learning · Abierta · 30 dic 2026
+- [#4 feat(controllers): add tuned rule, predictive control and oracles](https://github.com/GonxKZ/energypilot-safe-deep-reinforcement-learning/pull/4) · GonxKZ/energypilot-safe-deep-reinforcement-learning · Abierta · 30 dic 2026
+- [#6 refactor(gui): split the window into tabs that never block or show made-up data](https://github.com/GonxKZ/disksense64/pull/6) · GonxKZ/disksense64 · Abierta · 30 dic 2026
+- [#1065 feat(semantica-de-valor): la copia superficial y la profunda explicadas pieza a pieza, con catorce casos](https://github.com/GonxKZ/interactive-learningBook/pull/1065) · GonxKZ/interactive-learningBook · Abierta · 30 dic 2026
+- [#1061 feat(inmutabilidad): el árbol de claves, explicado pieza a pieza](https://github.com/GonxKZ/interactive-learningBook/pull/1061) · GonxKZ/interactive-learningBook · Abierta · 30 dic 2026
 
 ### Commits públicos recientes
 
-- [build(app): compile, lint and test from a clean clone, and check it in CI (#5)](https://github.com/GonxKZ/pointer-quest-web/commit/280b1c499e1cf1790218d635e9647b780d99e6dd) · GonxKZ/pointer-quest-web · 28 dic 2026
-- [refactor(repo): drop the forensic kit that no program uses (#5)](https://github.com/GonxKZ/disksense64/commit/92431675662874eb6c23377fab9aea1bbd31a43f) · GonxKZ/disksense64 · 28 dic 2026
-- [refactor: remove back-end pieces and utilities that nobody calls (#7)](https://github.com/GonxKZ/compiler-cpp/commit/054574b17e033b277b5ab9e1024df48bfeaa1fad) · GonxKZ/compiler-cpp · 28 dic 2026
-- [Merge branch 'main' into refactor/remove-unused-backend-code](https://github.com/GonxKZ/compiler-cpp/commit/7c21298375ce8451c3813f612d51f7502f8609af) · GonxKZ/compiler-cpp · 28 dic 2026
-- [build: make the project installable, runnable and checked by CI (#1)](https://github.com/GonxKZ/transcriptor-video-audio/commit/035c2c2309ae6ad4ada4b4da5c286f76125b10e8) · GonxKZ/transcriptor-video-audio · 28 dic 2026
+- [Merge pull request #1055 from GonxKZ/test/lote-42](https://github.com/GonxKZ/interactive-learningBook/commit/c0698ffb5bab3eccd85ca12e983b2450b42589b2) · GonxKZ/interactive-learningBook · 30 dic 2026
+- [build: set up the package, contracts and checks (#1)](https://github.com/GonxKZ/quantlab-multimodal-financial-intelligence/commit/d8306d9465356b5be44dfc9592960a33ea6b6947) · GonxKZ/quantlab-multimodal-financial-intelligence · 30 dic 2026
+- [docs(estado): setenta y una láminas explicadas](https://github.com/GonxKZ/interactive-learningBook/commit/d8834ae3737effbbabb5a12029b9358c2d3017a7) · GonxKZ/interactive-learningBook · 30 dic 2026
+- [Merge pull request #1046](https://github.com/GonxKZ/interactive-learningBook/commit/c132c3e6b38f97c2b6bb7ee935aea2735439441c) · GonxKZ/interactive-learningBook · 30 dic 2026
+- [Merge pull request #1050](https://github.com/GonxKZ/interactive-learningBook/commit/10c82d592415fe466063c70fc93238d7538bf59b) · GonxKZ/interactive-learningBook · 30 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
@@ -57,22 +57,22 @@ Bytes de código en 74 de 74 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 42.0% | 280.155.032 |
-| Rust | 28.2% | 188.193.186 |
-| Python | 13.9% | 92.979.045 |
-| JavaScript | 3.6% | 23.898.406 |
-| C++ | 3.4% | 22.990.586 |
-| Java | 3.4% | 22.526.644 |
-| MDX | 1.9% | 12.802.346 |
-| CSS | 0.8% | 5.442.305 |
-| Shell | 0.6% | 3.781.042 |
+| TypeScript | 43.6% | 289.536.591 |
+| Rust | 28.3% | 188.193.513 |
+| Python | 14.3% | 94.759.976 |
+| JavaScript | 3.5% | 23.544.230 |
+| Java | 3.4% | 22.562.988 |
+| MDX | 2.0% | 13.047.592 |
+| C++ | 1.4% | 9.304.829 |
+| CSS | 0.9% | 5.753.599 |
+| Shell | 0.6% | 3.713.642 |
 | PLpgSQL | 0.5% | 3.581.739 |
-| PowerShell | 0.4% | 2.412.342 |
-| HTML | 0.3% | 2.160.557 |
-| C | 0.2% | 1.625.049 |
+| PowerShell | 0.4% | 2.409.943 |
+| HTML | 0.3% | 2.039.693 |
+| C | 0.2% | 1.621.712 |
 | Fluent | 0.2% | 1.183.132 |
 | Cuda | 0.1% | 652.456 |
-| Astro | 0.1% | 562.096 |
+| Astro | 0.1% | 571.562 |
 | Jupyter Notebook | 0.1% | 492.347 |
 | TeX | 0.1% | 424.593 |
 | C# | 0.1% | 357.062 |
@@ -88,4 +88,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 28/12/2026, 18:44:15 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 30/12/2026, 16:04:12 (Europe/Madrid). Actualización programada cada día.</sub>
