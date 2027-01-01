@@ -10,15 +10,15 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 30 dic 2025 al 30 dic 2026. Datos del calendario de contribuciones de GitHub.
+Del 01 ene 2026 al 01 ene 2027. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
-| Total, incluidas las privadas que GitHub permite contabilizar | 54.872 |
-| Commits con desglose disponible | 49.431 |
-| Pull requests con desglose disponible | 3033 |
-| Issues con desglose disponible | 2118 |
-| Revisiones de PR con desglose disponible | 276 |
+| Total, incluidas las privadas que GitHub permite contabilizar | 54.952 |
+| Commits con desglose disponible | 49.453 |
+| Pull requests con desglose disponible | 3063 |
+| Issues con desglose disponible | 2135 |
+| Revisiones de PR con desglose disponible | 287 |
 | Contribuciones privadas sin desglose | 0 |
 
 Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub no permite clasificarlas aquí como commits, PRs o issues. Los detalles de actividad que aparecen debajo son públicos.
@@ -29,27 +29,27 @@ Las contribuciones privadas sin desglose ya están incluidas en el total. GitHub
 
 | Repositorio | Lenguaje principal | Último push |
 |---|---|---|
+| [GonxKZ/energypilot-safe-deep-reinforcement-learning](https://github.com/GonxKZ/energypilot-safe-deep-reinforcement-learning) | Python | 01 ene 2027 |
+| [GonxKZ/swarmops-multi-agent-deep-reinforcement-learning](https://github.com/GonxKZ/swarmops-multi-agent-deep-reinforcement-learning) | Python | 01 ene 2027 |
+| [GonxKZ/agentsentinel-agentic-security-evaluation](https://github.com/GonxKZ/agentsentinel-agentic-security-evaluation) | Python | 31 dic 2026 |
+| [GonxKZ/quantlab-multimodal-financial-intelligence](https://github.com/GonxKZ/quantlab-multimodal-financial-intelligence) | Python | 31 dic 2026 |
 | [GonxKZ/interactive-learningBook](https://github.com/GonxKZ/interactive-learningBook) | TypeScript | 30 dic 2026 |
-| [GonxKZ/energypilot-safe-deep-reinforcement-learning](https://github.com/GonxKZ/energypilot-safe-deep-reinforcement-learning) | Python | 30 dic 2026 |
-| [GonxKZ/neurophm-self-supervised-predictive-maintenance](https://github.com/GonxKZ/neurophm-self-supervised-predictive-maintenance) | Python | 30 dic 2026 |
-| [GonxKZ/compiler-cpp](https://github.com/GonxKZ/compiler-cpp) | C++ | 30 dic 2026 |
-| [GonxKZ/swarmops-multi-agent-deep-reinforcement-learning](https://github.com/GonxKZ/swarmops-multi-agent-deep-reinforcement-learning) | Python | 30 dic 2026 |
 
 ### PRs públicas recientes
 
-- [#6 feat(environment): add training, records and the CityLearn judge](https://github.com/GonxKZ/energypilot-safe-deep-reinforcement-learning/pull/6) · GonxKZ/energypilot-safe-deep-reinforcement-learning · Abierta · 30 dic 2026
-- [#4 feat(controllers): add tuned rule, predictive control and oracles](https://github.com/GonxKZ/energypilot-safe-deep-reinforcement-learning/pull/4) · GonxKZ/energypilot-safe-deep-reinforcement-learning · Abierta · 30 dic 2026
-- [#6 refactor(gui): split the window into tabs that never block or show made-up data](https://github.com/GonxKZ/disksense64/pull/6) · GonxKZ/disksense64 · Abierta · 30 dic 2026
-- [#1065 feat(semantica-de-valor): la copia superficial y la profunda explicadas pieza a pieza, con catorce casos](https://github.com/GonxKZ/interactive-learningBook/pull/1065) · GonxKZ/interactive-learningBook · Abierta · 30 dic 2026
-- [#1061 feat(inmutabilidad): el árbol de claves, explicado pieza a pieza](https://github.com/GonxKZ/interactive-learningBook/pull/1061) · GonxKZ/interactive-learningBook · Abierta · 30 dic 2026
+- [#1067 feat(cpython-en-marcha): de cuatro renglones de Python a sus 38 bytes, etapa a etapa](https://github.com/GonxKZ/interactive-learningBook/pull/1067) · GonxKZ/interactive-learningBook · Abierta · 30 dic 2026
+- [#9 feat(service): keep the history, score operations and record reviews](https://github.com/GonxKZ/graphsentinel-temporal-graph-intelligence/pull/9) · GonxKZ/graphsentinel-temporal-graph-intelligence · Abierta · 30 dic 2026
+- [#1070 feat(laminas): una lambda por dentro, contada pieza a pieza y con trece casos](https://github.com/GonxKZ/interactive-learningBook/pull/1070) · GonxKZ/interactive-learningBook · Abierta · 30 dic 2026
+- [#16 feat: build versioned point-in-time prices and the quarterly universe](https://github.com/GonxKZ/quantlab-multimodal-financial-intelligence/pull/16) · GonxKZ/quantlab-multimodal-financial-intelligence · Abierta · 30 dic 2026
+- [#8 feat(signal): compute transforms and fault indicators from one definition](https://github.com/GonxKZ/neurophm-self-supervised-predictive-maintenance/pull/8) · GonxKZ/neurophm-self-supervised-predictive-maintenance · Abierta · 30 dic 2026
 
 ### Commits públicos recientes
 
+- [feat(catalog): describe the 120 lessons and open them from an accessible list (#15)](https://github.com/GonxKZ/pointer-quest-web/commit/b428f24016719b63b2ea41044ad802cf059bc16a) · GonxKZ/pointer-quest-web · 30 dic 2026
+- [fix(ecs): make components, entity ids and queries work (#10)](https://github.com/GonxKZ/ecc-learning-engine/commit/c0b5fe73a9f903086f7a0fe7827a0a7e4c44573f) · GonxKZ/ecc-learning-engine · 30 dic 2026
+- [test: look for the control that is there, not for the whole list (#5)](https://github.com/GonxKZ/agentsentinel-agentic-security-evaluation/commit/04e69cf38c73a995596027d9be70d687e7ee2379) · GonxKZ/agentsentinel-agentic-security-evaluation · 30 dic 2026
 - [Merge pull request #1055 from GonxKZ/test/lote-42](https://github.com/GonxKZ/interactive-learningBook/commit/c0698ffb5bab3eccd85ca12e983b2450b42589b2) · GonxKZ/interactive-learningBook · 30 dic 2026
-- [build: set up the package, contracts and checks (#1)](https://github.com/GonxKZ/quantlab-multimodal-financial-intelligence/commit/d8306d9465356b5be44dfc9592960a33ea6b6947) · GonxKZ/quantlab-multimodal-financial-intelligence · 30 dic 2026
-- [docs(estado): setenta y una láminas explicadas](https://github.com/GonxKZ/interactive-learningBook/commit/d8834ae3737effbbabb5a12029b9358c2d3017a7) · GonxKZ/interactive-learningBook · 30 dic 2026
-- [Merge pull request #1046](https://github.com/GonxKZ/interactive-learningBook/commit/c132c3e6b38f97c2b6bb7ee935aea2735439441c) · GonxKZ/interactive-learningBook · 30 dic 2026
-- [Merge pull request #1050](https://github.com/GonxKZ/interactive-learningBook/commit/10c82d592415fe466063c70fc93238d7538bf59b) · GonxKZ/interactive-learningBook · 30 dic 2026
+- [Merge remote-tracking branch 'origin/master' into feat/lesson-catalog](https://github.com/GonxKZ/pointer-quest-web/commit/d71c5cbc1830b27e8f66e6f68ca9032bafdaa2cf) · GonxKZ/pointer-quest-web · 30 dic 2026
 
 ### Lenguajes de los repositorios consultados
 
@@ -57,13 +57,13 @@ Bytes de código en 74 de 74 repositorios detectados, con 36 privados incluidos 
 
 | Lenguaje | Porcentaje | Bytes |
 |---|---:|---:|
-| TypeScript | 43.6% | 289.536.591 |
+| TypeScript | 43.6% | 289.856.146 |
 | Rust | 28.3% | 188.193.513 |
-| Python | 14.3% | 94.759.976 |
+| Python | 14.3% | 94.759.978 |
 | JavaScript | 3.5% | 23.544.230 |
 | Java | 3.4% | 22.562.988 |
 | MDX | 2.0% | 13.047.592 |
-| C++ | 1.4% | 9.304.829 |
+| C++ | 1.4% | 9.262.700 |
 | CSS | 0.9% | 5.753.599 |
 | Shell | 0.6% | 3.713.642 |
 | PLpgSQL | 0.5% | 3.581.739 |
@@ -88,4 +88,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 30/12/2026, 16:04:12 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 1/1/2027, 16:48:03 (Europe/Madrid). Actualización programada cada día.</sub>
