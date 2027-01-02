@@ -10,7 +10,7 @@ Ingeniero de software. C/C++, inteligencia artificial, ciberseguridad y rendimie
 
 ### Actividad en GitHub
 
-Del 01 ene 2026 al 01 ene 2027. Datos del calendario de contribuciones de GitHub.
+Del 02 ene 2026 al 02 ene 2027. Datos del calendario de contribuciones de GitHub.
 
 | Métrica | Contribuciones |
 |---|---:|
@@ -88,4 +88,4 @@ La búsqueda de actividad pública se ha limitado a las páginas más recientes.
 
 [Funcionamiento y límites de las estadísticas](docs/actualizacion.md).
 
-<sub>Actualizado el 1/1/2027, 16:48:03 (Europe/Madrid). Actualización programada cada día.</sub>
+<sub>Actualizado el 2/1/2027, 15:27:15 (Europe/Madrid). Actualización programada cada día.</sub>
